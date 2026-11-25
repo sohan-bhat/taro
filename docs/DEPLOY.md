@@ -229,7 +229,7 @@ npx vercel@latest redeploy https://YOUR-LATEST-PRODUCTION-DEPLOYMENT.vercel.app
 
 ## 7. The Invite Taro button in Google Meet (optional)
 
-`apps/extension` is a browser extension for Chromium browsers (Chrome, Edge, Brave, Opera, Arc, Vivaldi) and Firefox that adds an **Invite Taro** button to Google Meet's bottom bar. Ready to load builds of both are on the [latest release](https://github.com/sohan-bhat/Taro/releases/latest), and `pnpm --filter @taro/extension package` rebuilds them. Its README covers trying it unpacked, publishing it to the Chrome Web Store, Edge Add-ons, and addons.mozilla.org, and how a Google Workspace admin force-installs it for a whole company.
+`apps/extension` is a browser extension for Chromium browsers (Chrome, Edge, Brave, Opera, Arc, Vivaldi) and Firefox that adds an **Invite Taro** button to Google Meet's bottom bar. Ready to load builds of both are on the [latest release](https://github.com/sohan-bhat/taro/releases/latest), and `pnpm --filter @taro/extension package` rebuilds them. Its README covers trying it unpacked, publishing it to the Chrome Web Store, Edge Add-ons, and addons.mozilla.org, and how a Google Workspace admin force-installs it for a whole company.
 
 1. Publish it (or load it unpacked while testing) and note its extension ID.
 2. On the API, set `EXTENSION_IDS` to that ID (comma separate several builds). Firefox gives every install its own random origin, so it has no ID to list; the API accepts any Firefox extension origin once `EXTENSION_IDS` is set.

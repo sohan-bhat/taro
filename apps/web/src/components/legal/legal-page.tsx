@@ -4,7 +4,7 @@ import { Footer } from '@/components/landing/footer';
 
 const C = 'mx-auto w-full max-w-page px-4 min-[400px]:px-5 md:px-10';
 
-export const REPO_URL = 'https://github.com/sohan-bhat/Taro';
+export const REPO_URL = 'https://github.com/sohan-bhat/taro';
 
 /** A plain reading page: title, date, a short intro, then sections. */
 export function LegalPage({ title, updated, intro, children }: { title: string; updated: string; intro: React.ReactNode; children: React.ReactNode }) {

@@ -24,8 +24,8 @@ The Taro extension puts an Invite Taro button in Google Meet's bottom bar. One c
 
 | Browser | Download |
 |---|---|
-| Chrome, Edge, Brave, Opera, Arc, Vivaldi | [taro-extension-chromium.zip](https://github.com/sohan-bhat/Taro/releases/latest/download/taro-extension-chromium.zip) |
-| Firefox 128 or newer | [taro-extension-firefox.zip](https://github.com/sohan-bhat/Taro/releases/latest/download/taro-extension-firefox.zip) |
+| Chrome, Edge, Brave, Opera, Arc, Vivaldi | [taro-extension-chromium.zip](https://github.com/sohan-bhat/taro/releases/latest/download/taro-extension-chromium.zip) |
+| Firefox 128 or newer | [taro-extension-firefox.zip](https://github.com/sohan-bhat/taro/releases/latest/download/taro-extension-firefox.zip) |
 | Safari | Not supported yet |
 
 Install steps are under [Deploying](#extension).
@@ -123,8 +123,8 @@ Workspaces normally use Groq or OpenAI for transcription. For offline developmen
 
 Download the build for your browser:
 
-- Chrome, Edge, Brave, Opera, Arc, and Vivaldi: [taro-extension-chromium.zip](https://github.com/sohan-bhat/Taro/releases/latest/download/taro-extension-chromium.zip)
-- Firefox 128 or newer: [taro-extension-firefox.zip](https://github.com/sohan-bhat/Taro/releases/latest/download/taro-extension-firefox.zip)
+- Chrome, Edge, Brave, Opera, Arc, and Vivaldi: [taro-extension-chromium.zip](https://github.com/sohan-bhat/taro/releases/latest/download/taro-extension-chromium.zip)
+- Firefox 128 or newer: [taro-extension-firefox.zip](https://github.com/sohan-bhat/taro/releases/latest/download/taro-extension-firefox.zip)
 - Safari: not supported yet
 
 Chrome, Edge, and other Chromium browsers:

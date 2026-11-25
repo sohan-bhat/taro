@@ -13,7 +13,7 @@ const JSON_LD = JSON.stringify({
   '@type': 'SoftwareSourceCode',
   name: 'Taro',
   url: 'https://trytaro.vercel.app',
-  codeRepository: 'https://github.com/sohan-bhat/Taro',
+  codeRepository: 'https://github.com/sohan-bhat/taro',
   author: { '@type': 'Person', '@id': 'https://sohanbhat.me/#person', ...AUTHOR },
 });
 
