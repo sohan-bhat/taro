@@ -113,5 +113,5 @@ test('the saved snapshot: dates in its zone, long runs without a duration, and r
     .flatMap((d) => d.actionLogs.map((l) => describeRequest(l, { enabledActions: demo.setup.github.enabledActions }).link))
     .filter((link) => link !== undefined);
   assert.ok(links.length > 0);
-  for (const link of links) assert.match(link.href, /^https:\/\/github\.com\/sohan-bhat\/VacantCourt\/(issues|pull)\/\d+$/);
+  for (const link of links) assert.match(link.href, /^https:\/\/github\.com\/sohan-bhat\/vacantcourt\/(issues|pull)\/\d+$/);
 });

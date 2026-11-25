@@ -19,7 +19,7 @@ export const snapshot = {
     "connected": true,
     "configured": true,
     "accountLogin": "sohan-bhat",
-    "repo": "sohan-bhat/VacantCourt",
+    "repo": "sohan-bhat/vacantcourt",
     "needsRepo": false,
     "enabledActions": [
       "create_github_issue",
@@ -262,7 +262,7 @@ export const snapshot = {
             "source": "groq"
           },
           "status": "success",
-          "result": "Opened PR #21 in sohan-bhat/VacantCourt: https://github.com/sohan-bhat/VacantCourt/pull/21",
+          "result": "Opened PR #21 in sohan-bhat/vacantcourt: https://github.com/sohan-bhat/vacantcourt/pull/21",
           "createdAt": "2026-08-26T03:05:34.521Z"
         },
         {
@@ -278,7 +278,7 @@ export const snapshot = {
             "source": "groq"
           },
           "status": "success",
-          "result": "Opened PR #20 in sohan-bhat/VacantCourt: https://github.com/sohan-bhat/VacantCourt/pull/20",
+          "result": "Opened PR #20 in sohan-bhat/vacantcourt: https://github.com/sohan-bhat/vacantcourt/pull/20",
           "createdAt": "2026-08-26T03:04:40.364Z"
         },
         {
@@ -339,7 +339,7 @@ export const snapshot = {
             "source": "groq"
           },
           "status": "success",
-          "result": "Opened PR #19 in sohan-bhat/VacantCourt: https://github.com/sohan-bhat/VacantCourt/pull/19",
+          "result": "Opened PR #19 in sohan-bhat/vacantcourt: https://github.com/sohan-bhat/vacantcourt/pull/19",
           "createdAt": "2026-08-26T01:46:57.787Z"
         },
         {
@@ -385,7 +385,7 @@ export const snapshot = {
             "source": "groq"
           },
           "status": "success",
-          "result": "Opened issue #18 in sohan-bhat/VacantCourt: https://github.com/sohan-bhat/VacantCourt/issues/18",
+          "result": "Opened issue #18 in sohan-bhat/vacantcourt: https://github.com/sohan-bhat/vacantcourt/issues/18",
           "createdAt": "2026-08-24T03:22:34.055Z"
         },
         {
@@ -431,7 +431,7 @@ export const snapshot = {
             "source": "groq"
           },
           "status": "success",
-          "result": "Opened issue #17 in sohan-bhat/VacantCourt: https://github.com/sohan-bhat/VacantCourt/issues/17",
+          "result": "Opened issue #17 in sohan-bhat/vacantcourt: https://github.com/sohan-bhat/vacantcourt/issues/17",
           "createdAt": "2026-08-24T03:16:32.413Z"
         },
         {
@@ -474,7 +474,7 @@ export const snapshot = {
             "source": "fallback_regex"
           },
           "status": "success",
-          "result": "Opened issue #16 in sohan-bhat/VacantCourt: https://github.com/sohan-bhat/VacantCourt/issues/16",
+          "result": "Opened issue #16 in sohan-bhat/vacantcourt: https://github.com/sohan-bhat/vacantcourt/issues/16",
           "createdAt": "2026-08-24T03:04:23.695Z"
         },
         {
@@ -489,7 +489,7 @@ export const snapshot = {
             "source": "fallback_regex"
           },
           "status": "success",
-          "result": "Opened issue #15 in sohan-bhat/VacantCourt: https://github.com/sohan-bhat/VacantCourt/issues/15",
+          "result": "Opened issue #15 in sohan-bhat/vacantcourt: https://github.com/sohan-bhat/vacantcourt/issues/15",
           "createdAt": "2026-08-24T03:02:11.533Z"
         },
         {
@@ -579,7 +579,7 @@ export const snapshot = {
             "source": "gemini"
           },
           "status": "success",
-          "result": "Opened issue #12 in sohan-bhat/VacantCourt: https://github.com/sohan-bhat/VacantCourt/issues/12",
+          "result": "Opened issue #12 in sohan-bhat/vacantcourt: https://github.com/sohan-bhat/vacantcourt/issues/12",
           "createdAt": "2026-08-24T00:25:28.496Z"
         },
         {
@@ -829,7 +829,7 @@ export const snapshot = {
             "source": "gemini"
           },
           "status": "success",
-          "result": "Created issue #11 in sohan-bhat/VacantCourt: https://github.com/sohan-bhat/VacantCourt/issues/11",
+          "result": "Created issue #11 in sohan-bhat/vacantcourt: https://github.com/sohan-bhat/vacantcourt/issues/11",
           "createdAt": "2026-08-23T03:00:43.472Z"
         },
         {
@@ -889,7 +889,7 @@ export const snapshot = {
             "source": "gemini"
           },
           "status": "success",
-          "result": "Created issue #10 in sohan-bhat/VacantCourt: https://github.com/sohan-bhat/VacantCourt/issues/10",
+          "result": "Created issue #10 in sohan-bhat/vacantcourt: https://github.com/sohan-bhat/vacantcourt/issues/10",
           "createdAt": "2026-08-23T00:02:08.136Z"
         }
       ]
@@ -917,7 +917,7 @@ export const snapshot = {
             "source": "gemini"
           },
           "status": "success",
-          "result": "Created issue #9 in sohan-bhat/VacantCourt: https://github.com/sohan-bhat/VacantCourt/issues/9",
+          "result": "Created issue #9 in sohan-bhat/vacantcourt: https://github.com/sohan-bhat/vacantcourt/issues/9",
           "createdAt": "2026-08-22T23:48:49.293Z"
         }
       ]
