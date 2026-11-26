@@ -2,7 +2,7 @@ import localFont from 'next/font/local';
 
 // The faces are copies of the Google Fonts files, kept in font-files/ so a
 // build never has to fetch them. All four are under the SIL Open Font
-// License; the licenses are in font-files/licenses.
+// License; the licenses are beside them in font-files/.
 
 // Words a person said aloud. Italic only, the variable font.
 export const saidFace = localFont({
