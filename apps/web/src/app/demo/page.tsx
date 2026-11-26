@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { Suspense } from 'react';
-import { DemoApp, DemoFromAddress } from '@/components/demo/demo-app';
+import { DemoApp, DemoFromAddress } from '@/demo/demo-app';
 
 export const metadata: Metadata = { title: 'Demo' };
 
