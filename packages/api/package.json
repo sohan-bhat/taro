@@ -9,7 +9,7 @@
     "start": "node --enable-source-maps dist/index.js",
     "typecheck": "tsc --noEmit",
     "test": "node --env-file=test.env --import tsx --test \"src/**/*.test.ts\"",
-    "export-demo": "tsx src/scripts/export-demo.ts",
+    "export-demo": "tsx src/export-demo.ts",
     "clean": "rm -rf dist"
   },
   "dependencies": {

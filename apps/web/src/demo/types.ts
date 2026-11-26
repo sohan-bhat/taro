@@ -1,4 +1,4 @@
-// Shape of the frozen demo snapshot (packages/api/src/scripts/export-demo.ts). The generated module
+// Shape of the frozen demo snapshot (packages/api/src/export-demo.ts). The generated module
 // is a wide `as const` literal, so arrays here are readonly and adapt.ts can check the literal
 // against these types. Fields the exporter gained later are optional: older snapshots still fit,
 // and adapt.ts infers what they leave out.
