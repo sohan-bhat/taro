@@ -9,7 +9,7 @@ import { COPY } from '@taro/shared';
 import { CompanyModel, MeetingModel } from '../db/models';
 import type { MeetingDoc } from '../db/models/Meeting';
 import type { HydratedDocument } from 'mongoose';
-import { env } from '../config/env';
+import { env } from '../lib/env';
 import { randomToken, sha256 } from '../lib/crypto';
 import { log } from '../lib/logger';
 import type { MeetingLink } from '../lib/meetingUrl';

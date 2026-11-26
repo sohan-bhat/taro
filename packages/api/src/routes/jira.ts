@@ -7,7 +7,7 @@
 import { Router, type Router as RouterType } from 'express';
 import { TICKET_CAPABILITIES } from '@taro/shared';
 import { JiraConnectionModel } from '../db/models';
-import { env, jiraConfigured } from '../config/env';
+import { env, jiraConfigured } from '../lib/env';
 import { asyncHandler } from '../middleware/errorHandler';
 import { requireAdmin, requireAuth, type AuthedRequest } from '../middleware/auth';
 import { ValidationError } from '../lib/errors';

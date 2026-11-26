@@ -12,7 +12,7 @@
 import { Types } from 'mongoose';
 import { CalendarOccurrenceModel, CompanyModel } from '../../db/models';
 import type { CalendarOccurrenceDoc, OccurrenceBot } from '../../db/models/CalendarOccurrence';
-import { env, googleCalendarConfigured } from '../../config/env';
+import { env, googleCalendarConfigured } from '../../lib/env';
 import { calendarInvitesConfigured } from '../../lib/inviteAddress';
 import { randomToken, sha256 } from '../../lib/crypto';
 import { log, errorMessage } from '../../lib/logger';

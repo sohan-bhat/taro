@@ -8,7 +8,7 @@
  */
 
 import express, { Router, type NextFunction, type Request, type Response, type Router as RouterType } from 'express';
-import { env } from '../config/env';
+import { env } from '../lib/env';
 import { asyncHandler } from '../middleware/errorHandler';
 import { calendarInvitesConfigured } from '../lib/inviteAddress';
 import { safeEqual, sha256 } from '../lib/crypto';

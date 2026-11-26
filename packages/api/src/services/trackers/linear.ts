@@ -5,7 +5,7 @@
  */
 
 import { DEFAULT_TICKET_ACTIONS, type TrackerSpace } from '@taro/shared';
-import { env } from '../../config/env';
+import { env } from '../../lib/env';
 import { LinearConnectionModel, type LinearConnectionDoc } from '../../db/models/LinearConnection';
 import { decryptSecret, encryptSecret } from '../../lib/crypto';
 import { log, errorMessage } from '../../lib/logger';

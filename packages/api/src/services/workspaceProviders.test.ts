@@ -1,7 +1,7 @@
 import { test, type TestContext } from 'node:test';
 import assert from 'node:assert/strict';
 import { COPY } from '@taro/shared';
-import { env } from '../config/env';
+import { env } from '../lib/env';
 import { CompanyModel, MeetingModel } from '../db/models';
 import { encryptSecret } from '../lib/crypto';
 import { LaunchError, launchMeeting } from './meetingLauncher';

@@ -5,7 +5,7 @@
  * compatible server actually implements; the caller validates the result.
  */
 
-import { env } from '../../config/env';
+import { env } from '../../lib/env';
 import { getLlmProvider } from '@taro/shared';
 import { safeFetch } from './safeFetch';
 import {

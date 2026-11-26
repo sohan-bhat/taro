@@ -16,7 +16,7 @@ import type { HydratedDocument } from 'mongoose';
 import { mongoose } from '../../db/mongo';
 import { CalendarOccurrenceModel, GoogleCalendarConnectionModel, UserModel } from '../../db/models';
 import type { GoogleCalendarConnectionDoc } from '../../db/models/GoogleCalendarConnection';
-import { env } from '../../config/env';
+import { env } from '../../lib/env';
 import { decryptSecret, randomToken, safeEqual, sha256 } from '../../lib/crypto';
 import { log, errorMessage } from '../../lib/logger';
 import { DIRTY, syncInBackground } from './bots';

@@ -1,7 +1,7 @@
 /** What Setup shows for Linear and Jira, and cleaning both up when a workspace goes away. */
 
 import { DEFAULT_TICKET_ACTIONS, type TrackerStatus } from '@taro/shared';
-import { jiraConfigured, linearConfigured } from '../../config/env';
+import { jiraConfigured, linearConfigured } from '../../lib/env';
 import { JiraConnectionModel, LinearConnectionModel, LinearGrantModel } from '../../db/models';
 import type { JiraConnectionDoc } from '../../db/models/JiraConnection';
 import type { LinearConnectionDoc } from '../../db/models/LinearConnection';

@@ -14,7 +14,7 @@ import { Router, type Router as RouterType } from 'express';
 import { GITHUB_CAPABILITIES } from '@taro/shared';
 import { GithubConnectionModel, GithubGrantModel } from '../db/models';
 import type { GrantedInstallation } from '../db/models/GithubGrant';
-import { env, githubAppConfigured, githubOAuthConfigured } from '../config/env';
+import { env, githubAppConfigured, githubOAuthConfigured } from '../lib/env';
 import { asyncHandler } from '../middleware/errorHandler';
 import { requireAdmin, requireAuth, type AuthedRequest } from '../middleware/auth';
 import { ValidationError } from '../lib/errors';

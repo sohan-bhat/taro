@@ -12,7 +12,7 @@
 
 import { WebSocket } from 'ws';
 import { COPY, type SttProviderId } from '@taro/shared';
-import { env } from '../../config/env';
+import { env } from '../../lib/env';
 import { log, errorMessage } from '../../lib/logger';
 import { createAsrStream, type AsrStream } from '../asr';
 import { pcmToFloat32 } from '../audio';

@@ -9,7 +9,7 @@ import {
   linearConfigured,
   serverSttAvailable,
   slackConfigured,
-} from '../config/env';
+} from '../lib/env';
 import { calendarInvitesConfigured } from '../lib/inviteAddress';
 
 export const metaRouter: RouterType = Router();

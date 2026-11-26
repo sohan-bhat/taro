@@ -7,7 +7,7 @@
 import { Router, type NextFunction, type Request, type Response, type Router as RouterType } from 'express';
 import { TICKET_CAPABILITIES } from '@taro/shared';
 import { LinearConnectionModel, LinearGrantModel } from '../db/models';
-import { linearConfigured } from '../config/env';
+import { linearConfigured } from '../lib/env';
 import { asyncHandler } from '../middleware/errorHandler';
 import { requireAdmin, requireAuth, type AuthedRequest } from '../middleware/auth';
 import { ValidationError } from '../lib/errors';

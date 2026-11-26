@@ -7,7 +7,7 @@
 import { Router, type Router as RouterType } from 'express';
 import { getLlmProvider, getSttProvider } from '@taro/shared';
 import { CompanyModel } from '../db/models';
-import { serverSttAvailable } from '../config/env';
+import { serverSttAvailable } from '../lib/env';
 import { asyncHandler } from '../middleware/errorHandler';
 import { requireAdmin, requireAuth, type AuthedRequest } from '../middleware/auth';
 import { NotFoundError, ValidationError } from '../lib/errors';

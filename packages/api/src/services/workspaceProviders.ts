@@ -10,7 +10,7 @@ import { CompanyModel, type CompanyDoc } from '../db/models/Company';
 import { MeetingModel } from '../db/models/Meeting';
 import { decryptSecret } from '../lib/crypto';
 import { log, errorMessage } from '../lib/logger';
-import { env, serverSttAvailable } from '../config/env';
+import { env, serverSttAvailable } from '../lib/env';
 import type { LlmConfig } from './llm';
 import type { SttRuntimeConfig } from './stt';
 

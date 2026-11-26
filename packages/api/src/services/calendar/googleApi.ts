@@ -5,7 +5,7 @@
  * line or an error message.
  */
 
-import { env } from '../../config/env';
+import { env } from '../../lib/env';
 
 export const CALENDAR_SCOPE = 'https://www.googleapis.com/auth/calendar.events.readonly';
 // openid and email say which Google account was connected, so Setup can show it.

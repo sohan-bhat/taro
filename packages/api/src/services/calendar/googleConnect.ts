@@ -14,7 +14,7 @@
 import type { GoogleCalendarJoinMode, GoogleCalendarStatus } from '@taro/shared';
 import { GoogleCalendarConnectionModel, GoogleCalendarGrantModel } from '../../db/models';
 import type { GoogleCalendarConnectionDoc } from '../../db/models/GoogleCalendarConnection';
-import { env, googleCalendarConfigured } from '../../config/env';
+import { env, googleCalendarConfigured } from '../../lib/env';
 import { decryptSecret, encryptSecret, randomToken, sha256, signToken, verifyToken } from '../../lib/crypto';
 import { NotFoundError, ValidationError } from '../../lib/errors';
 import { log, errorMessage } from '../../lib/logger';

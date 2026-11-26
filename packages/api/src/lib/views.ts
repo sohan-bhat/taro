@@ -7,7 +7,7 @@ import type { CompanyDoc } from '../db/models/Company';
 import type { UserDoc } from '../db/models/User';
 import type { MeetingDoc } from '../db/models/Meeting';
 import type { ActionLogDoc } from '../db/models/ActionLog';
-import { env } from '../config/env';
+import { env } from './env';
 
 type WithId<T> = T & { _id: unknown };
 

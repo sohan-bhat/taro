@@ -7,7 +7,7 @@
 import http from 'http';
 import https from 'https';
 import type { LookupFunction } from 'net';
-import { env } from '../../config/env';
+import { env } from '../../lib/env';
 import { resolveWebhookTarget, WebhookUrlError } from './address';
 
 const TIMEOUT_MS = 10_000;

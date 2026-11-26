@@ -8,7 +8,7 @@
 
 import crypto from 'crypto';
 import { COPY, sentence } from '@taro/shared';
-import { env, githubAppConfigured } from '../config/env';
+import { env, githubAppConfigured } from '../lib/env';
 import { GithubConnectionModel } from '../db/models';
 import { errorMessage } from '../lib/logger';
 

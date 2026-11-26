@@ -4,7 +4,7 @@
  */
 
 import { COPY, cleanDashes, sentence } from '@taro/shared';
-import { env } from '../config/env';
+import { env } from '../lib/env';
 import { log, errorMessage } from '../lib/logger';
 import type { KeyCheck } from './llm';
 

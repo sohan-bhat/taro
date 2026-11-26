@@ -1,4 +1,4 @@
-import { env } from '../config/env';
+import { env } from './env';
 import { log } from './logger';
 
 function origin(value: string): string | null {

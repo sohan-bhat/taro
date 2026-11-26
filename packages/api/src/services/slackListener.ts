@@ -2,7 +2,7 @@ import { SocketModeClient } from '@slack/socket-mode';
 import { WebClient } from '@slack/web-api';
 import { COPY, MEETING_PLATFORMS } from '@taro/shared';
 import { SlackConnectionModel, UserModel } from '../db/models';
-import { env } from '../config/env';
+import { env } from '../lib/env';
 import { findMeetingLinks } from '../lib/meetingUrl';
 import { log, errorMessage } from '../lib/logger';
 import { readSlackToken } from './slack';

@@ -16,7 +16,7 @@ import {
   SlackConnectionModel,
   UserModel,
 } from '../db/models';
-import { env, githubAppConfigured, googleCalendarConfigured } from '../config/env';
+import { env, githubAppConfigured, googleCalendarConfigured } from '../lib/env';
 import { asyncHandler } from '../middleware/errorHandler';
 import { requireAdmin, requireAuth, requireOwner, type AuthedRequest } from '../middleware/auth';
 import { NotFoundError, ValidationError } from '../lib/errors';

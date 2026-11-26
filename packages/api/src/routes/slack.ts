@@ -1,7 +1,7 @@
 import { Router, type Router as RouterType } from 'express';
 import { WebClient } from '@slack/web-api';
 import { CompanyModel, SlackConnectionModel, UserModel } from '../db/models';
-import { env, slackConfigured } from '../config/env';
+import { env, slackConfigured } from '../lib/env';
 import { asyncHandler } from '../middleware/errorHandler';
 import { requireAdmin, requireAuth, type AuthedRequest } from '../middleware/auth';
 import { claimOwnership, linkSlackTeam, unlinkSlackTeam } from '../services/accounts';

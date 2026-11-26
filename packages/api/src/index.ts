@@ -1,5 +1,5 @@
 // Must be the first import so a missing env var fails fast, before anything else loads.
-import { env, googleCalendarConfigured } from './config/env';
+import { env, googleCalendarConfigured } from './lib/env';
 
 import express from 'express';
 import http from 'http';

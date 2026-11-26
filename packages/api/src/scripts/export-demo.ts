@@ -12,7 +12,7 @@
  * --feature    the meeting /demo opens on
  * --time-zone  the IANA zone every time on /demo is shown in (default America/Los_Angeles)
  */
-import '../config/env';
+import '../lib/env';
 import fs from 'fs';
 import path from 'path';
 import { parseArgs } from 'util';

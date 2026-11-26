@@ -7,7 +7,7 @@
  */
 import fs from 'fs';
 import path from 'path';
-import { env } from '../config/env';
+import { env } from '../lib/env';
 
 const LOG_PATH = path.resolve(process.cwd(), 'realtime-debug.log');
 

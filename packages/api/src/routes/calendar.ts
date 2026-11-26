@@ -9,7 +9,7 @@
 import { Router, type NextFunction, type Request, type Response, type Router as RouterType } from 'express';
 import { isValidObjectId } from 'mongoose';
 import { UserModel } from '../db/models';
-import { googleCalendarConfigured } from '../config/env';
+import { googleCalendarConfigured } from '../lib/env';
 import { asyncHandler } from '../middleware/errorHandler';
 import { requireAdmin, requireAuth, type AuthedRequest } from '../middleware/auth';
 import { NotFoundError } from '../lib/errors';

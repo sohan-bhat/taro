@@ -8,7 +8,7 @@
 import { Router, type NextFunction, type Request, type Response, type Router as RouterType } from 'express';
 import type { GoogleCalendarJoinMode } from '@taro/shared';
 import { GoogleCalendarConnectionModel, UserModel } from '../db/models';
-import { googleCalendarConfigured } from '../config/env';
+import { googleCalendarConfigured } from '../lib/env';
 import { asyncHandler } from '../middleware/errorHandler';
 import { requireAuth, type AuthedRequest } from '../middleware/auth';
 import { ValidationError } from '../lib/errors';

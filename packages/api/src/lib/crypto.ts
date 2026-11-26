@@ -1,5 +1,5 @@
 import crypto from 'crypto';
-import { env } from '../config/env';
+import { env } from './env';
 
 // One operator secret (ENCRYPTION_KEY) feeds two derived keys via HKDF, so the
 // key that encrypts stored API keys is never also used to sign OAuth state.

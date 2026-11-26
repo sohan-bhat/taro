@@ -6,7 +6,7 @@
  */
 
 import { randomInt } from 'crypto';
-import { env } from '../config/env';
+import { env } from './env';
 import { log } from './logger';
 
 const ALPHABET = '0123456789abcdefghijklmnopqrstuvwxyz';
