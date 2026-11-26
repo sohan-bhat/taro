@@ -2,7 +2,7 @@ import { test, type TestContext } from 'node:test';
 import assert from 'node:assert/strict';
 import { CalendarOccurrenceModel, CompanyModel, GoogleCalendarConnectionModel, UserModel } from '../../db/models';
 import { encryptSecret, sha256 } from '../../lib/crypto';
-import { memoryModel, useMemory, type Doc, type MemoryModel } from '../../lib/testing/memoryModel';
+import { memoryModel, useMemory, type Doc, type MemoryModel } from '../../lib/memoryModel';
 import { CALENDAR_SCOPE } from './googleApi';
 import { disconnect } from './googleConnect';
 import { channelNotified, googleCalendarTick, POLL_MS, refreshTokenContext, SAFETY_POLL_MS } from './googleSync';

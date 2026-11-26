@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { CalendarOccurrenceModel, CompanyModel } from '../../db/models';
 import { encryptSecret } from '../../lib/crypto';
 import { ConflictError, NotFoundError } from '../../lib/errors';
-import { memoryModel, useMemory } from '../../lib/testing/memoryModel';
+import { memoryModel, useMemory } from '../../lib/memoryModel';
 import { keyContext } from '../workspaceProviders';
 import { decideOccurrence, restoreOccurrence, skipOccurrence, upcomingFor } from './invitations';
 

@@ -6,7 +6,7 @@ import express from 'express';
 import { GoogleCalendarConnectionModel, GoogleCalendarGrantModel } from '../db/models';
 import { decryptSecret, signToken } from '../lib/crypto';
 import { oidcNonce } from '../lib/oidc';
-import { memoryModel, useMemory, type MemoryModel } from '../lib/testing/memoryModel';
+import { memoryModel, useMemory, type MemoryModel } from '../lib/memoryModel';
 import { CALENDAR_SCOPE } from '../services/calendar/googleApi';
 import { connectUrl, redeemGrant, updateSettings } from '../services/calendar/googleConnect';
 import { refreshTokenContext } from '../services/calendar/googleSync';

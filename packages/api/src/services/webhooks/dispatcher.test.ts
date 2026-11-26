@@ -5,7 +5,7 @@ import type { AddressInfo } from 'net';
 import { WebhookDeliveryModel, WebhookEndpointModel } from '../../db/models';
 import type { WebhookDeliveryDoc } from '../../db/models/WebhookDelivery';
 import { encryptSecret } from '../../lib/crypto';
-import { memoryModel, useMemory } from '../../lib/testing/memoryModel';
+import { memoryModel, useMemory } from '../../lib/memoryModel';
 import { attempt, secretContext } from './dispatcher';
 import { DISABLE_AFTER_MS, verifySignature } from './events';
 
