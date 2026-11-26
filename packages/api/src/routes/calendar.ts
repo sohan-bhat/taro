@@ -10,8 +10,8 @@ import { Router, type NextFunction, type Request, type Response, type Router as 
 import { isValidObjectId } from 'mongoose';
 import { UserModel } from '../db/models';
 import { googleCalendarConfigured } from '../lib/env';
-import { asyncHandler } from '../middleware/errorHandler';
-import { requireAdmin, requireAuth, type AuthedRequest } from '../middleware/auth';
+import { asyncHandler } from '../lib/errorHandler';
+import { requireAdmin, requireAuth, type AuthedRequest } from '../lib/auth';
 import { NotFoundError } from '../lib/errors';
 import { calendarInvitesConfigured, inviteAddressFor } from '../lib/inviteAddress';
 import { rateLimit } from '../lib/rateLimit';

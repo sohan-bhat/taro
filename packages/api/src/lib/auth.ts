@@ -2,8 +2,8 @@ import type { Request, Response, NextFunction } from 'express';
 import type { WorkspaceRole } from '@taro/shared';
 import { SessionModel, UserModel } from '../db/models';
 import type { SessionKind } from '../db/models/Session';
-import { sha256, randomToken } from '../lib/crypto';
-import { log, errorMessage } from '../lib/logger';
+import { sha256, randomToken } from './crypto';
+import { log, errorMessage } from './logger';
 import { applySlackRole, slackStanding } from '../services/accounts';
 
 const DAY_MS = 24 * 60 * 60 * 1000;

@@ -8,8 +8,8 @@ import { Router, type NextFunction, type Request, type Response, type Router as 
 import { TICKET_CAPABILITIES } from '@taro/shared';
 import { LinearConnectionModel, LinearGrantModel } from '../db/models';
 import { linearConfigured } from '../lib/env';
-import { asyncHandler } from '../middleware/errorHandler';
-import { requireAdmin, requireAuth, type AuthedRequest } from '../middleware/auth';
+import { asyncHandler } from '../lib/errorHandler';
+import { requireAdmin, requireAuth, type AuthedRequest } from '../lib/auth';
 import { ValidationError } from '../lib/errors';
 import { decryptSecret, encryptSecret, randomToken, sha256, signToken, verifyToken } from '../lib/crypto';
 import { resolveReturnTo } from '../lib/origins';

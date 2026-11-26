@@ -17,7 +17,7 @@ import { Router, type Router as RouterType } from 'express';
 import { isValidObjectId } from 'mongoose';
 import { COPY, MEETING_STATUS, cleanDashes } from '@taro/shared';
 import { ActionLogModel, MeetingModel } from '../db/models';
-import { asyncHandler } from '../middleware/errorHandler';
+import { asyncHandler } from '../lib/errorHandler';
 import { safeEqual, sha256 } from '../lib/crypto';
 import { log, errorMessage } from '../lib/logger';
 import { SlackService } from '../services';

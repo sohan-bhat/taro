@@ -22,8 +22,8 @@
 import { Router, type Request, type Response, type Router as RouterType } from 'express';
 import { CompanyModel, LoginCodeModel, SessionModel, UserModel } from '../db/models';
 import { env, googleSignInConfigured, slackConfigured } from '../lib/env';
-import { asyncHandler } from '../middleware/errorHandler';
-import { createSession, requireAuth, type AuthedRequest } from '../middleware/auth';
+import { asyncHandler } from '../lib/errorHandler';
+import { createSession, requireAuth, type AuthedRequest } from '../lib/auth';
 import { peekTokenType, randomToken, sha256, signToken, verifyToken } from '../lib/crypto';
 import { checkGoogleIdToken, decodeJwtPayload, IdTokenRejected, oidcNonce, type Claims } from '../lib/oidc';
 import { resolveReturnTo } from '../lib/origins';

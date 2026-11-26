@@ -1,6 +1,6 @@
 import { Request, Response, NextFunction, RequestHandler } from 'express';
 import crypto from 'crypto';
-import { AppError } from '../lib/errors';
+import { AppError } from './errors';
 
 // Tags each response with a request ID so a report from a user can be correlated with server logs.
 export function errorHandler(

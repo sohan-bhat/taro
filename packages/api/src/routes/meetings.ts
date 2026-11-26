@@ -1,8 +1,8 @@
 import { Router, type Router as RouterType } from 'express';
 import { isValidObjectId } from 'mongoose';
 import { ActionLogModel, CompanyModel, MeetingModel, UserModel } from '../db/models';
-import { asyncHandler } from '../middleware/errorHandler';
-import { requireAuthOrExtension, webSessionOnly, type AuthedRequest } from '../middleware/auth';
+import { asyncHandler } from '../lib/errorHandler';
+import { requireAuthOrExtension, webSessionOnly, type AuthedRequest } from '../lib/auth';
 import { NotFoundError, ValidationError } from '../lib/errors';
 import { meetLinkFromCode, normalizeMeetingUrl } from '../lib/meetingUrl';
 import { rateLimit } from '../lib/rateLimit';

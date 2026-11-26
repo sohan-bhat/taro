@@ -12,8 +12,8 @@ import { Router, type Router as RouterType } from 'express';
 import { isValidObjectId } from 'mongoose';
 import type { ConnectedSession } from '@taro/shared';
 import { SessionModel } from '../db/models';
-import { asyncHandler } from '../middleware/errorHandler';
-import { createSession, requireAuth, type AuthedRequest } from '../middleware/auth';
+import { asyncHandler } from '../lib/errorHandler';
+import { createSession, requireAuth, type AuthedRequest } from '../lib/auth';
 import { NotFoundError } from '../lib/errors';
 import { rateLimit } from '../lib/rateLimit';
 

@@ -17,8 +17,8 @@ import {
   UserModel,
 } from '../db/models';
 import { env, githubAppConfigured, googleCalendarConfigured } from '../lib/env';
-import { asyncHandler } from '../middleware/errorHandler';
-import { requireAdmin, requireAuth, requireOwner, type AuthedRequest } from '../middleware/auth';
+import { asyncHandler } from '../lib/errorHandler';
+import { requireAdmin, requireAuth, requireOwner, type AuthedRequest } from '../lib/auth';
 import { NotFoundError, ValidationError } from '../lib/errors';
 import { publicUser, publicWorkspace } from '../lib/views';
 import { log, errorMessage } from '../lib/logger';

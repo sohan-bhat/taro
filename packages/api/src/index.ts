@@ -31,7 +31,7 @@ import { calendarInvitesConfigured } from './lib/inviteAddress';
 import { slackListener } from './services/slackListener';
 import { startKeepAwake } from './services/keepAwake';
 import { realtimeSessions, type Direction } from './services/realtime';
-import { errorHandler } from './middleware/errorHandler';
+import { errorHandler } from './lib/errorHandler';
 import { isAllowedCorsOrigin } from './lib/origins';
 import { log, errorMessage } from './lib/logger';
 
