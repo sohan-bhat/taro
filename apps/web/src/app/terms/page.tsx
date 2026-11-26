@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { LegalPage, LINK, REPO_URL, Section } from '@/components/legal/legal-page';
+import { LegalPage, LINK, REPO_URL, Section } from '@/components/legal-page';
 
 export const metadata: Metadata = {
   title: 'Terms of Service',

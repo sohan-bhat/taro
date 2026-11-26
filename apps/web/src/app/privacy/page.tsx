@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { LegalPage, LINK, Points, REPO_URL, Section } from '@/components/legal/legal-page';
+import { LegalPage, LINK, Points, REPO_URL, Section } from '@/components/legal-page';
 
 export const metadata: Metadata = {
   title: 'Privacy Policy',
